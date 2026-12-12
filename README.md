@@ -17,7 +17,7 @@
 ### 🧑‍💻 Mühendislik Yaklaşımım & Teknik Profilim
 
 - 🎓 **Kocaeli Üniversitesi Bilgisayar Mühendisliği** 2. sınıf öğrencisiyim (3.45 GPA); yazılım mühendisliği temellerini sistem programlama ve nesne yönelimli mimarilerle pekiştiriyorum.
-- 🔬 **KOÜ Gömülü Sistemler Laboratuvarı** web geliştirme ekibinde hastane randevu sistemleri ve havalimanı kule takip yazılımları gibi gerçek zamanlı kurumsal uygulamalar üzerinde çalışıyorum.
+- 🔬 **KOÜ Gömülü Sistemler Laboratuvarı** web geliştirme ekibinde havalimanı kule takip yazılımları gibi gerçek zamanlı kurumsal uygulamalar üzerinde çalışıyorum.
 - 🏗️ Projelerde **backend-first** yaklaşımını benimsiyorum: Önce veri modellerini, uç nokta (API) sözleşmelerini, JWT tabanlı güvenlik katmanlarını ve veritabanı bütünlüğünü kurguluyor; ardından istemci arayüzünü bu omurga üzerine inşa ediyorum.
 - 🤖 Büyük dil modellerini (LLM) yapılandırılmış JSON çıktılarıyla iş akışlarına entegre ediyor; Python ile veri işleme ve koordinat çıkarma boru hatları (pipelines) kuruyorum.
 
