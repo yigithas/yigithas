@@ -63,13 +63,6 @@
 
 ---
 
-### ⚙️ Sistem & Algoritma Çalışmaları
-
-- **Çoklu Teknisyen Görev Çizelgeleme Simülatörü (C):** SJF, Priority, Round Robin ve konum duyarlı özel hibrit (LAHP) zamanlama algoritmalarını karşılaştıran düşük seviyeli simülasyon motoru.
-- **Mars Keşif Aracı Grid Simülasyonu (Java):** Polimorfik hareket arayüzleri (`CanFly`, `CanJump`), arazi engelleri ve harita dosyası ayrıştırıcısı içeren nesne yönelimli motor.
-
----
-
 ### 📊 GitHub İstatistikleri
 
 <div align="center">
